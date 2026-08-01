@@ -1,111 +1,111 @@
 message_id,action,message_type,reason,confidence,evidence_message_ids
-msg_023,,,,,
-msg_091,,,,,
-msg_090,,,,,
-msg_048,,,,,
-msg_040,,,,,
-msg_075,,,,,
-msg_005,,,,,
-msg_104,,,,,
-msg_069,,,,,
-msg_107,,,,,
-msg_070,,,,,
-msg_003,,,,,
-msg_099,,,,,
-msg_008,,,,,
-msg_092,,,,,
-msg_060,,,,,
-msg_004,,,,,
-msg_030,,,,,
-msg_045,,,,,
-msg_052,,,,,
-msg_009,,,,,
-msg_071,,,,,
-msg_016,,,,,
-msg_065,,,,,
-msg_038,,,,,
-msg_086,,,,,
-msg_014,,,,,
-msg_094,,,,,
-msg_029,,,,,
-msg_105,,,,,
-msg_002,,,,,
-msg_010,,,,,
-msg_078,,,,,
-msg_013,,,,,
-msg_018,,,,,
-msg_044,,,,,
-msg_032,,,,,
-msg_106,,,,,
-msg_006,,,,,
-msg_109,,,,,
-msg_108,,,,,
-msg_019,,,,,
-msg_088,,,,,
-msg_056,,,,,
-msg_027,,,,,
-msg_050,,,,,
-msg_083,,,,,
-msg_063,,,,,
-msg_033,,,,,
-msg_061,,,,,
-msg_020,,,,,
-msg_017,,,,,
-msg_058,,,,,
-msg_026,,,,,
-msg_047,,,,,
-msg_046,,,,,
-msg_042,,,,,
-msg_079,,,,,
-msg_098,,,,,
-msg_037,,,,,
-msg_007,,,,,
-msg_085,,,,,
-msg_001,,,,,
-msg_021,,,,,
-msg_028,,,,,
-msg_012,,,,,
-msg_064,,,,,
-msg_103,,,,,
-msg_031,,,,,
-msg_057,,,,,
-msg_087,,,,,
-msg_067,,,,,
-msg_039,,,,,
-msg_082,,,,,
-msg_066,,,,,
-msg_049,,,,,
-msg_015,,,,,
-msg_051,,,,,
-msg_097,,,,,
-msg_089,,,,,
-msg_053,,,,,
-msg_059,,,,,
-msg_024,,,,,
-msg_072,,,,,
-msg_036,,,,,
-msg_076,,,,,
-msg_055,,,,,
-msg_102,,,,,
-msg_080,,,,,
-msg_093,,,,,
-msg_034,,,,,
-msg_035,,,,,
-msg_101,,,,,
-msg_041,,,,,
-msg_011,,,,,
-msg_110,,,,,
-msg_095,,,,,
-msg_074,,,,,
-msg_073,,,,,
-msg_054,,,,,
-msg_068,,,,,
-msg_100,,,,,
-msg_062,,,,,
-msg_096,,,,,
-msg_043,,,,,
-msg_077,,,,,
-msg_081,,,,,
-msg_025,,,,,
-msg_084,,,,,
-msg_022,,,,,
+msg_023,notify,payment,Trusted payment reminder.,0.9,message_0102;message_0243;message_0101
+msg_091,mute,scam,High risk or spam detected.,0.8,message_0238
+msg_090,notify,personal,Active personal interaction.,0.8,none
+msg_048,mute,scam,High risk or spam detected.,0.9,message_0237;message_0099;message_0151
+msg_040,notify,forward,Muted group but urgent/mention.,0.8,message_0136
+msg_075,notify,business_update,Event or update.,0.7,message_0206;message_0205
+msg_005,mute,payment,Untrusted payment reminder.,0.8,message_0049;message_0095;message_0401
+msg_104,digest,personal,Low priority personal interaction.,0.6,message_0232;message_0050;message_0335
+msg_069,mute,forward,User muted this group.,0.9,message_0177;message_0193
+msg_107,digest,forward,User engages with forwards/greetings occasionally.,0.6,message_0213;message_0369;message_0235
+msg_070,mute,scam,High risk or spam detected.,0.8,message_0213;message_0199;message_0195
+msg_003,digest,promotion,"Safe promotion, bundled for later.",0.8,message_0400;message_0031;message_0267
+msg_099,digest,greeting,User engages with forwards/greetings occasionally.,0.6,message_0055;message_0227;message_0228
+msg_008,notify,business_update,Event or update.,0.7,message_0296;message_0071;message_0072
+msg_092,notify,payment,Trusted payment reminder.,0.9,none
+msg_060,notify,urgent,Urgent personal/group message.,0.9,message_0404;message_0284;message_0176
+msg_004,notify,business_update,Event or update.,0.7,message_0064;message_0245;message_0063
+msg_030,mute,forward,User muted this group.,0.9,message_0050;message_0335;message_0115
+msg_045,notify,personal,Active personal interaction.,0.8,message_0146;message_0145
+msg_052,digest,promotion,"Safe promotion, bundled for later.",0.8,message_0159;message_0207;message_0208
+msg_009,mute,greeting,User muted this group.,0.9,message_0073;message_0074
+msg_071,notify,personal,Active personal interaction.,0.8,none
+msg_016,mute,forward,Low engagement forward/greeting.,0.8,message_0024
+msg_065,digest,promotion,"Safe promotion, bundled for later.",0.8,message_0185;message_0186;message_0261
+msg_038,mute,forward,Low engagement forward/greeting.,0.8,message_0131;message_0132
+msg_086,notify,business_update,Event or update.,0.7,none
+msg_014,mute,promotion,User opted out of promotions.,0.9,message_0258;message_0083;message_0018
+msg_094,digest,promotion,"Safe promotion, bundled for later.",0.8,none
+msg_029,digest,forward,User engages with forwards/greetings occasionally.,0.6,message_0049;message_0095;message_0401
+msg_105,mute,forward,Low engagement forward/greeting.,0.8,message_0373;message_0233
+msg_002,notify,event,Event or update.,0.7,message_0003;message_0041;message_0059
+msg_010,notify,business_update,Event or update.,0.7,message_0011;message_0076;message_0075
+msg_078,mute,scam,High risk or spam detected.,0.9,message_0211
+msg_013,digest,personal,Low priority personal interaction.,0.6,none
+msg_018,mute,forward,Low engagement forward/greeting.,0.8,message_0026
+msg_044,mute,forward,Low engagement forward/greeting.,0.8,message_0143
+msg_032,notify,personal,Active personal interaction.,0.8,message_0119;message_0285
+msg_106,notify,personal,Active personal interaction.,0.8,message_0376;message_0234
+msg_006,notify,personal,Active personal interaction.,0.8,message_0029;message_0129;message_0215
+msg_109,mute,payment,Untrusted payment reminder.,0.8,message_0237;message_0099;message_0151
+msg_108,notify,business_update,Event or update.,0.7,message_0094;message_0093
+msg_019,notify,business_update,Event or update.,0.7,message_0094;message_0236;message_0093
+msg_088,mute,personal,User muted this group.,0.9,none
+msg_056,notify,greeting,Muted group but urgent/mention.,0.8,message_0168;message_0241;message_0167
+msg_027,notify,business_update,Event or update.,0.7,message_0272;message_0033;message_0007
+msg_050,notify,business_update,Event or update.,0.7,message_0155;message_0279;message_0156
+msg_083,notify,personal,Active personal interaction.,0.8,none
+msg_063,mute,scam,High risk or spam detected.,0.9,message_0181;message_0182
+msg_033,notify,urgent,Urgent personal/group message.,0.9,message_0121
+msg_061,mute,forward,User muted this group.,0.9,message_0177;message_0042;message_0193
+msg_020,mute,scam,High risk or spam detected.,0.9,none
+msg_017,mute,payment,User muted this group.,0.9,none
+msg_058,mute,forward,User muted this group.,0.9,message_0241;message_0078;message_0039
+msg_026,notify,business_update,Event or update.,0.7,message_0107;message_0108;message_0032
+msg_047,mute,payment,Untrusted payment reminder.,0.8,message_0151;message_0150;message_0149
+msg_046,mute,payment,Untrusted payment reminder.,0.8,message_0148;message_0147
+msg_042,notify,personal,Active personal interaction.,0.8,message_0139;message_0140
+msg_079,mute,payment,Untrusted payment reminder.,0.8,none
+msg_098,notify,personal,Active personal interaction.,0.8,message_0359;message_0168;message_0226
+msg_037,notify,personal,Active personal interaction.,0.8,message_0001
+msg_007,digest,personal,Explicitly not urgent.,0.9,message_0070;message_0069
+msg_085,notify,business_update,Event or update.,0.7,none
+msg_001,digest,greeting,User engages with forwards/greetings occasionally.,0.6,message_0057;message_0240
+msg_021,mute,payment,Untrusted payment reminder.,0.8,message_0029;message_0129;message_0215
+msg_028,notify,business_update,Event or update.,0.7,message_0034;message_0111;message_0112
+msg_012,mute,forward,Low engagement forward/greeting.,0.8,message_0080;message_0247;message_0079
+msg_064,mute,forward,Low engagement forward/greeting.,0.8,message_0201;message_0087;message_0183
+msg_103,notify,personal,Active personal interaction.,0.8,message_0231;message_0049;message_0401
+msg_031,digest,greeting,User engages with forwards/greetings occasionally.,0.6,message_0118;message_0117;message_0249
+msg_057,notify,personal,Active personal interaction.,0.8,message_0003;message_0041;message_0059
+msg_087,mute,personal,User muted this group.,0.9,none
+msg_067,mute,payment,Untrusted payment reminder.,0.8,message_0029;message_0044;message_0098
+msg_039,mute,payment,Untrusted payment reminder.,0.8,message_0209;message_0133;message_0051
+msg_082,notify,personal,Active personal interaction.,0.8,none
+msg_066,mute,promotion,User opted out of promotions.,0.9,message_0188
+msg_049,digest,promotion,"Safe promotion, bundled for later.",0.8,message_0153;message_0291;message_0154
+msg_015,notify,personal,Active personal interaction.,0.8,message_0213;message_0199;message_0195
+msg_051,mute,promotion,User opted out of promotions.,0.9,message_0157;message_0257;message_0104
+msg_097,digest,greeting,User engages with forwards/greetings occasionally.,0.6,message_0359;message_0226;message_0167
+msg_089,notify,personal,Active personal interaction.,0.8,none
+msg_053,digest,forward,User engages with forwards/greetings occasionally.,0.6,message_0253;message_0161;message_0411
+msg_059,mute,payment,Untrusted payment reminder.,0.8,message_0053
+msg_024,mute,promotion,User opted out of promotions.,0.9,message_0157;message_0257;message_0104
+msg_072,digest,forward,User engages with forwards/greetings occasionally.,0.6,message_0213;message_0199;message_0195
+msg_036,notify,business_update,Event or update.,0.7,message_0127;message_0128;message_0283
+msg_076,digest,promotion,"Safe promotion, bundled for later.",0.8,message_0159;message_0207;message_0208
+msg_055,notify,urgent,Urgent personal/group message.,0.9,message_0166;message_0165
+msg_102,notify,personal,Active personal interaction.,0.8,message_0060;message_0170;message_0059
+msg_080,notify,personal,Active personal interaction.,0.8,message_0216;message_0130;message_0190
+msg_093,notify,payment,Trusted payment reminder.,0.9,none
+msg_034,notify,forward,Muted group but urgent/mention.,0.8,message_0123;message_0241;message_0039
+msg_035,notify,business_update,Event or update.,0.7,message_0125;message_0126;message_0281
+msg_101,notify,personal,Active personal interaction.,0.8,message_0268;message_0370;message_0229
+msg_041,notify,business_update,Event or update.,0.7,message_0138;message_0137
+msg_011,mute,forward,User muted this group.,0.9,message_0123;message_0241;message_0078
+msg_110,mute,forward,Low engagement forward/greeting.,0.8,message_0238
+msg_095,digest,personal,Low priority personal interaction.,0.6,message_0201;message_0087;message_0024
+msg_074,mute,forward,User muted this group.,0.9,message_0223;message_0204;message_0358
+msg_073,mute,forward,Low engagement forward/greeting.,0.8,none
+msg_054,mute,payment,Untrusted payment reminder.,0.8,message_0163
+msg_068,notify,personal,Active personal interaction.,0.8,message_0191
+msg_100,notify,personal,Active personal interaction.,0.8,message_0055;message_0228;message_0362
+msg_062,digest,forward,User engages with forwards/greetings occasionally.,0.6,message_0129;message_0215;message_0216
+msg_096,notify,personal,Active personal interaction.,0.8,none
+msg_043,digest,forward,User engages with forwards/greetings occasionally.,0.6,message_0129;message_0215;message_0216
+msg_077,notify,event,Event or update.,0.7,message_0209;message_0133;message_0051
+msg_081,notify,personal,Active personal interaction.,0.8,none
+msg_025,digest,promotion,"Safe promotion, bundled for later.",0.8,message_0105;message_0106;message_0239
+msg_084,notify,business_update,Event or update.,0.7,none
+msg_022,mute,payment,Untrusted payment reminder.,0.8,message_0099;message_0151;message_0150

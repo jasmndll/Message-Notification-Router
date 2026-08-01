@@ -1,0 +1,6 @@
+pandas
+pytesseract
+Pillow
+SpeechRecognition
+pocketsphinx
+pydub
